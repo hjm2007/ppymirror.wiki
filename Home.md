@@ -8,7 +8,7 @@
 
 1、注册一个github.com账号，并登录；
 
-2、打开 https://github.com/hjm2007/ppymirror/
+2、打开 https://github.com/hjm2007/ppymirror
 
 3、点右上角的Fork链接，fork完成后就得到了一个你自己的镜像网址。
 
@@ -39,7 +39,7 @@ https://docs.github.com/cn/github/authenticating-to-github/connecting-to-github-
 
 `git config --global core.autocrlf input  `
 
-`git clone git@github.com:your-github-username/bnews.git  `
+`git clone git@github.com:your-github-username/ppymirror.git  `
 
 `cd bnews  `
 
@@ -53,7 +53,7 @@ Windows 则先打开Git CMD命令行，依次执行下列命令：
 
 `git config --global core.autocrlf true  `
 
-`git clone git@github.com:your-github-username/bnews.git  `
+`git clone git@github.com:your-github-username/ppymirror.git  `
 
 `cd bnews  `
 
